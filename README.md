@@ -6,6 +6,11 @@ Esse foi mais um projeto desenvolvido com Angular, com uma estrutura mais robust
 
 Para funcionar o projeto e ver como todo fluxo do projeto funciona, primeiramente é recomendado que você utilize o node na versão 16.20.2 e o Angular na versão 13.1.4, pois foi utilizada a forma de aplicação modular.
 
+Instale o NVM na sua máquina e o utilize para realizar a troca de versão do node, executando o comando:
+
+- nvm install ```version```
+- nvm use ```version```
+
 ## Inicialização *Moments*
 
 Para rodar o frontend do Projeto, execute o comando no terminal:
