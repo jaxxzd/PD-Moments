@@ -11,7 +11,7 @@ Instale o NVM na sua máquina e o utilize para realizar a troca de versão do no
 - nvm install ```version```
 - nvm use ```version```
 
-Instale o Angular na versão recomendada usando o comando (Certifique-se de que o gerenciador de pacotes *npm* esteja instalado):
+Instale o Angular na versão recomendada usando o comando (Certifique-se de que o gerenciador de pacotes do node *npm* esteja instalado):
 
 - ```npx @angular/cli@13.1 new Angular --skip-git```
 
