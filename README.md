@@ -19,3 +19,59 @@ Para rodar o backend do Projeto, execute o comando no terminal:
 - cd backend
 -  node ace serve
 
+# Tecnologias Utilizadas *Moments*
+
+- Angular
+- Node
+- TypeScript
+- Adonis
+- SQLite
+- HTML
+- CSS
+- TypeScript
+- Postman
+- Git
+
+# Estrutura de arquivos *Moments*
+
+## 📁 Estrutura de arquivos
+
+```
+PD-Moments/
+└── moments/
+    ├── backend/                      # API em AdonisJS
+    │   ├── app/
+    │   │   ├── Controllers/Http/     # Lógica das requisições
+    │   │   ├── Exceptions/           # Tratamento de erros
+    │   │   └── Models/               # Modelos Moment e Comment
+    │   ├── config/                   # Configurações (CORS, banco etc.)
+    │   ├── database/
+    │   │   └── migrations/           # Criação das tabelas
+    │   ├── start/
+    │   │   └── routes.ts             # Rotas da API
+    │   └── .env.example              # Modelo das variáveis de ambiente
+    │
+    └── frontend/                     # Aplicação em Angular
+        └── src/
+            ├── app/
+            │   ├── components/
+            │   │   ├── footer/       # footer da aplicação
+            │   │   ├── header/       # header da aplicação
+            │   │   ├── messages/     # Mensagens de aviso
+            │   │   ├── moments-form/ # Formulário de criar e editar
+            │   │   └── pages/
+            │   │       ├── about/    # Página sobre
+            │   │       ├── edit-moment/ # Página de formulário para edição do momento
+            │   │       ├── home/     # Página que exibe os cards de momentos
+            │   │       ├── moment/   # Detalhes e comentários
+            │   │       └── new-moment/
+            │   ├── services/         # Comunicação com a API e mensagens
+            │   ├── app-routing.module.ts # Mapa de navegação
+            │   ├── app.module.ts     # Organiza e registra módulos e componentes
+            │   ├── Comment.ts        # Interfaces
+            │   ├── Moment.ts         # Interfaces
+            │   └── Response.ts       # Interfaces
+            ├── assets/               # Logos e ícones
+            ├── environments/         # URL da API
+            └── styles.css            # Estilos globais
+```
