@@ -1,6 +1,6 @@
 ## Projeto *Moments*
 
-Esse foi mais um projeto desenvolvido com Angular, com uma estrutura mais robusta, fazendo o frontend utilizando uma forma de aplicação modular, mas com o desenvolvimento componentizado e requisições com a API construída através do Adonis, disponibilizado pelo Matheus Battisti - Horda de Codar e PD CASE Informática LTDA!
+Esse foi mais um projeto desenvolvido com Angular, com uma estrutura mais robusta, fazendo o frontend utilizando uma forma de aplicação modular, mas com o desenvolvimento componentizado e requisições com a API construída através do Adonis, disponibilizado pelo Matheus Battisti - Horda de Codar e PD CASE Informática LTDA.
 
 ## Funcionamento *Moments*
 
