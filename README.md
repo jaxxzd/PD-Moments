@@ -4,12 +4,21 @@ Esse foi mais um projeto desenvolvido com Angular, com uma estrutura mais robust
 
 ## Funcionamento *Moments*
 
-Para funcionar o projeto e ver como todo fluxo do projeto funciona, primeiramente é recomendado que você utilize o node na versão 16.20.2 e o Angular na versão 13.1.4, pois foi utilizada a forma de aplicação modular.
+Para funcionar o projeto e ver como todo fluxo do projeto funciona, primeiramente é recomendado que você utilize o node na versão 16.20.2 e o Angular na versão 13.1, pois foi utilizada a forma de aplicação modular.
 
 Instale o NVM na sua máquina e o utilize para realizar a troca de versão do node, executando o comando:
 
 - nvm install ```version```
 - nvm use ```version```
+
+Instale o Angular na versão recomendada usando o comando (Certifique-se de que o gerenciador de pacotes *npm* esteja instalado):
+
+- ```npx @angular/cli@13.1 new Angular --skip-git```
+
+Caso queira criar um novo componente dentro da pasta *components*, utilize o comando:
+
+- ```npx ng generate component components/nome-do-componente``` (sem o CLI instalado)
+- ```ng generate component components/nome-do-componente``` (Com o CLI instalado)
 
 ## Inicialização *Moments*
 
