@@ -1,0 +1,79 @@
+.home-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.home-container h1 {
+    margin-bottom: .5em;
+}
+
+.momentos-container {
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 80%;
+    margin: 0 auto;
+    justify-content: space-between;
+}
+
+.moment {
+    width: 32%;
+    margin-bottom: 1em;
+    text-align: center;
+}
+
+.moment img {
+    width: 100%;
+    margin-bottom: 1em;
+}
+
+.moment h3, .moment p {
+    margin-bottom: 1em;
+}
+
+.moment .date {
+    font-size: .7em;
+    font-style: italic;
+}
+
+a {
+    color: #8b1414;
+    transition: .3s ease;
+    padding: .3em .6em;
+    border-radius: 10px;
+}
+
+a:hover {
+    background-color: #fff4f4;
+}
+
+.search-container {
+    margin-bottom: 2em;
+    width: 100%;
+}
+
+.search-container form {
+    width: 30%;
+    position: relative;
+    margin: 0 auto;
+}
+
+.search-container fa-icon {
+    position: absolute;
+    top: 4px;
+    left: 8px;
+}
+
+.search-container input {
+    padding: .5em;
+    width: 100%;
+    text-align: center;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+}
+
+.img-moment {
+    border-radius: 10px;
+}

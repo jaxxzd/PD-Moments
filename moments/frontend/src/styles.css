@@ -1,0 +1,127 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Sorts+Mill+Goudy:ital@0;1&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: #000000;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #efefef;
+}
+
+a {
+  text-decoration: none;
+  color: #000000;
+  transition: 0.4s;
+}
+
+a:hover {
+  color: #000000;
+}
+
+.form {
+  width: 450px;
+  margin: 10px auto;
+  border-radius: 20px;
+  background-color: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(40px);
+  padding: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1em;
+}
+
+.form-group label {
+  font-weight: bold;
+  font-size: 0.9em;
+  margin-bottom: 0.4em;
+  color: black;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 0.6em;
+  color: #777;
+  font-size: 0.8em;
+  border: none;
+  outline: none;
+  border-radius: 10px;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  font-size: 14px;
+}
+
+input[type="submit"] {
+  width: 100%;
+  background-color: black;
+  border: 2px solid transparent;
+  padding: 0.6em 1em;
+  font-weight: bold;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+input[type="submit"]:hover {
+  color: #8b1414;
+}
+
+.validation-error p {
+  color: #dc3545;
+  margin-top: 0.4em;
+  border-left: 3px solid #dc3545;
+  padding-left: 0.2em;
+  font-size: 14px;
+  text-align: left;
+}
+
+/* Buttons */
+
+.edit-btn,
+.remove-btn {
+  border: 1px solid #efefef;
+  outline: none;
+  padding: 0.4em 1em;
+  font-size: 1em;
+  margin: 0 0.5em;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.edit-btn {
+  background-color: #6eb85c;
+  border-radius: 10px 0;
+  transition: .3s ease;
+}
+
+.remove-btn {
+  background-color: #f82410;
+  border-radius: 0 10px;
+}
+
+button fa-icon,
+a fa-icon {
+  margin-right: 0.2em;
+}
+
+.edit-btn:hover,
+.edit-btn:hover path {
+  background-color: #34552c;
+  color: #FFF;
+}
+
+.remove-btn:hover,
+.remove-btn:hover path {
+  background-color: #930000;
+  color: #FFF;
+}
